@@ -1,0 +1,14 @@
+{
+  "name": "vera-pakistan",
+  "version": "1.0.0",
+  "description": "Vera Pakistan — Premium Lifestyle Drinks Brand Website",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server && node index.js",
+    "install:all": "cd client && npm install && cd ../server && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
